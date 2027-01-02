@@ -1,0 +1,29 @@
+{
+ "id": "./",
+ "name": "LET self-review",
+ "short_name": "LET review",
+ "description": "Paid self-review app for the Philippine teacher licensure exam (LET, also called LEPT or BLEPT) with 5,000 questions, explanations, timed mock exams, flashcards and matching games.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffc83d",
+ "theme_color": "#ffc83d",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
